@@ -18,7 +18,7 @@
 ### About me
 
 - Self-taught, coding since **2023**.
-- Full-stack developer at **iso voyage**, working on the **dclicktec** travel platform (full-time, remote).
+- Full-stack developer at **Dclicktec**, working on the **dclicktec** travel platform (full-time, remote).
 - I also build my own products: **[manaraty.study](https://manaraty.study)** and **Mawid**.
 - Currently building the dclicktec mobile app with **React Native / Expo**.
 
